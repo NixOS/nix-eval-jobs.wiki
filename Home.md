@@ -23,10 +23,11 @@ eval:
          retry: 2
          script:
            - nix build --out-link "result-$attr" -L "$drvPath"
-           - |
-             if [[ -n "$CACHIX_SIGNING_KEY" ]]; then
-               nix run nixpkgs/nixpkgs-unstable#cachix -- push ${CACHIX_NAME:-mic92} "result-$attr"
-             fi
+           # useful if you want a binary cache
+           #- |
+           #  if [[ -n "$CACHIX_SIGNING_KEY" ]]; then
+           #    nix run nixpkgs/nixpkgs-unstable#cachix -- push "$CACHIX_NAME" "result-$attr"
+           #  fi
      EOF
      done < jobs
  artifacts:
