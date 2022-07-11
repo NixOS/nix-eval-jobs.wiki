@@ -43,3 +43,7 @@ build:
         job: eval
     strategy: depend
 ```
+
+## Buildbot
+
+See this [configuration](https://github.com/Mic92/dotfiles/tree/master/nixos/eve/modules/buildbot)
