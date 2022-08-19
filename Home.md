@@ -50,4 +50,4 @@ See this [configuration](https://github.com/Mic92/dotfiles/tree/master/nixos/eve
 
 ## Github actions
 
-Robotnix has an [example](https://github.com/danielfullmer/robotnix/blob/7145f2d4296cba209ad31c871d36edc42f69849d/.github/workflows/instantiate.yml#L18) in their repo
+Robotnix has an [example](https://github.com/danielfullmer/robotnix/blob/7145f2d4296cba209ad31c871d36edc42f69849d/.github/workflows/instantiate.yml#L18) in their repo.
