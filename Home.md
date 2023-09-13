@@ -50,6 +50,6 @@ See this [configuration](https://github.com/Mic92/dotfiles/tree/master/nixos/eve
 
 ## Github actions
 
-Robotnix has an [example](https://github.com/danielfullmer/robotnix/blob/7145f2d4296cba209ad31c871d36edc42f69849d/.github/workflows/instantiate.yml#L18) in their repo.
+The [nix-github-actions](https://github.com/nix-community/nix-github-actions) uses nix-eval-jobs under the hood.
 
-nixpkgs-unfree uses nix-eval-jobs to offer a Hydra-lite experience: <https://github.com/numtide/nixpkgs-unfree/blob/main/ci.sh>
+nixpkgs-unfree uses nix-eval-jobs to offer a Hydra-lite experience: <https://github.com/numtide/nixpkgs-unfree/blob/main/ci.sh> It scales a bit better if you have a lot of small packages (too much for a github build matrix)
