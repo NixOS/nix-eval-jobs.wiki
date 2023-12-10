@@ -46,7 +46,7 @@ build:
 
 ## Buildbot
 
-See this [configuration](https://github.com/Mic92/dotfiles/tree/master/nixos/eve/modules/buildbot)
+See [buildbot-nix](https://github.com/Mic92/buildbot-nix)
 
 ## Github actions
 
