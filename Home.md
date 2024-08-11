@@ -50,6 +50,4 @@ See [buildbot-nix](https://github.com/Mic92/buildbot-nix)
 
 ## Github actions
 
-The [nix-github-actions](https://github.com/nix-community/nix-github-actions) uses nix-eval-jobs under the hood.
-
 nixpkgs-unfree uses nix-eval-jobs to offer a Hydra-lite experience: <https://github.com/numtide/nixpkgs-unfree/blob/main/ci.sh> It scales a bit better if you have a lot of small packages (too much for a github build matrix)
