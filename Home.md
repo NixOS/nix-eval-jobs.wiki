@@ -44,7 +44,7 @@ build:
     strategy: depend
 ```
 
-## Buildbot
+## For Github/Gitea:
 
 See [buildbot-nix](https://github.com/Mic92/buildbot-nix)
 
